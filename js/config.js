@@ -23,7 +23,7 @@ window.INVITE = {
 
   // Paste the Google Apps Script web app URL here once it is deployed.
   // While empty, the RSVP form and blessings work in preview mode and save nothing.
-  backendUrl: "",
+  backendUrl: "https://script.google.com/macros/s/AKfycbyikGqUXZTT9HfltlPC4EWdo0hBXhPICUfNkgxSzy5x4iS0Y10i-KVFi00u3NGKkfLJ/exec",
 
   venues: [
     {
