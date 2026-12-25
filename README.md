@@ -8,12 +8,11 @@ Live at https://aswinram007.github.io/priyaswin/
 
 | What | Where |
 |---|---|
-| Names, intro line, events, times, venues, map links, stream links, contacts, RSVP choices | `js/config.js` |
+| Names, intro line, events, times, venues, map links, contacts, RSVP choices | `js/config.js` |
 | Menus | `js/menus.js` |
 | Music | `assets/audio/theme.mp3` |
 | Pictures | `assets/img/` |
 
-A stream link goes live on the page as soon as its `url` changes from `null` to a YouTube link.
 To drop the "Any Questions?" section, set `contacts.enabled` to `false`.
 
 ## RSVP and wishes

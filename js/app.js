@@ -282,7 +282,7 @@
   function openMenu(key) {
     if (!MENUS[key]) return;
     currentMenu = key;
-    currentMeal = MENUS[key].defaultMeal && MENUS[key].meals[MENUS[key].defaultMeal] ? MENUS[key].defaultMeal : Object.keys(MENUS[key].meals)[0];
+    currentMeal = Object.keys(MENUS[key].meals)[0]; // always open on the day's first meal
     renderMenu();
     $('.menu-scroll', menuModal).scrollTop = 0;
     openModal(menuModal);

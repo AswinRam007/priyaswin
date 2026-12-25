@@ -58,13 +58,6 @@ window.INVITE = {
       calendar: {
         title: "Shanmu & Aswin's Wedding",
         allDay: { start: "2027-02-24", endExclusive: "2027-02-26" }
-      },
-      streams: {
-        title: "Watch days one & two",
-        links: [
-          { label: "Day one stream", url: null },
-          { label: "Muhurtham stream", url: null }
-        ]
       }
     },
     {
@@ -84,11 +77,7 @@ window.INVITE = {
           ]
         }
       ],
-      calendar: { title: "Shanmu & Aswin's Wedding Reception" },
-      streams: {
-        title: "Watch the reception",
-        links: [{ label: "Stream", url: null }]
-      }
+      calendar: { title: "Shanmu & Aswin's Wedding Reception" }
     }
   ],
 

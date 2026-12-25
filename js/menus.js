@@ -19,7 +19,6 @@ window.MENUS = {
   d1: {
     sub: "WEDNESDAY 24 FEBRUARY · BHUVANA BHAVANAM",
     title: "Day One · Engagement",
-    defaultMeal: "Lunch",
     meals: {
       "Breakfast": [
         ["sw", [["பைனாப்பிள் கேசரி", "Pineapple Kesari"], ["முந்திரி பாயசம்", "Cashew Payasam"]]],
@@ -49,7 +48,6 @@ window.MENUS = {
   d2: {
     sub: "THURSDAY 25 FEBRUARY · BHUVANA BHAVANAM",
     title: "Day Two · Wedding",
-    defaultMeal: "Lunch",
     meals: {
       "Breakfast": [
         ["sw", [["காசி அல்வா", "Ash Gourd Halwa"], ["தேங்காய் ஸ்வீட் பப்பு ரொட்டை", "Pappu Rottai"]]],
@@ -70,7 +68,6 @@ window.MENUS = {
   r: {
     sub: "SUNDAY 7 MARCH · S.R KALYANA MAHAL",
     title: "Wedding Reception",
-    defaultMeal: "Dinner",
     meals: {
       "Breakfast": [
         ["sw", [["நெல்லை கோதுமை அல்வா", "Tirunelveli Wheat Halwa"]]],
