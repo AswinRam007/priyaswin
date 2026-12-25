@@ -95,10 +95,23 @@ window.INVITE = {
   contacts: {
     enabled: true,
     title: "Any Questions?",
-    subtitle: "These two have all the answers",
-    people: [
-      { name: "Mr. GD Ramalingam", relation: "Uncle of the bride", phone: "+919344557557", display: "+91 93445 57557" },
-      { name: "Mr. Badri Ganesh", relation: "Uncle of the bride", phone: "+919626959063", display: "+91 96269 59063" }
+    subtitle: "Happy to help with anything you need",
+    groups: [
+      {
+        title: "Gobichettipalayam",
+        note: "24 & 25 Feb · Engagement & Muhurtham",
+        people: [
+          { name: "Mr. GD Ramalingam", relation: "Uncle of the bride", phone: "+919344557557", display: "+91 93445 57557" },
+          { name: "Mr. Badri Ganesh", relation: "Uncle of the bride", phone: "+919626959063", display: "+91 96269 59063" }
+        ]
+      },
+      {
+        title: "Trichy",
+        note: "7 March · Wedding Reception",
+        people: [
+          { name: "Mr. Baskaran", relation: "Father of the groom", phone: "+919442827650", display: "+91 94428 27650" }
+        ]
+      }
     ]
   },
 

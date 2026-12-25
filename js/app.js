@@ -477,19 +477,37 @@
   });
 
   /* ---------- contacts ---------- */
-  if (C.contacts && C.contacts.enabled && C.contacts.people && C.contacts.people.length) {
-    var grid = $('#contact-grid');
-    C.contacts.people.forEach(function (p) {
-      var c = el('div', 'contact');
-      c.appendChild(el('div', 'contact-name', p.name));
-      if (p.relation) c.appendChild(el('div', 'contact-rel', p.relation));
-      c.appendChild(el('div', 'contact-phone', p.display || p.phone));
-      var acts = el('div', 'contact-actions');
-      var call = el('a', null, 'Call'); call.href = 'tel:' + p.phone;
-      var wa = el('a', null, 'WhatsApp'); wa.href = 'https://wa.me/' + p.phone.replace(/\D/g, ''); wa.target = '_blank'; wa.rel = 'noopener';
-      acts.appendChild(call); acts.appendChild(wa);
-      c.appendChild(acts);
-      grid.appendChild(c);
+  function contactCard(p) {
+    var c = el('div', 'contact');
+    c.appendChild(el('div', 'contact-name', p.name));
+    if (p.relation) c.appendChild(el('div', 'contact-rel', p.relation));
+    c.appendChild(el('div', 'contact-phone', p.display || p.phone));
+    var acts = el('div', 'contact-actions');
+    var call = el('a', null, 'Call'); call.href = 'tel:' + p.phone;
+    var wa = el('a', null, 'WhatsApp'); wa.href = 'https://wa.me/' + p.phone.replace(/\D/g, ''); wa.target = '_blank'; wa.rel = 'noopener';
+    acts.appendChild(call); acts.appendChild(wa);
+    c.appendChild(acts);
+    return c;
+  }
+  var cgroups = C.contacts && C.contacts.enabled ? (C.contacts.groups || (C.contacts.people ? [{ people: C.contacts.people }] : [])) : [];
+  if (cgroups.length) {
+    var cbox = $('#contact-grid');
+    cbox.className = 'contact-groups';
+    cgroups.forEach(function (g) {
+      var wrap = el('div', 'contact-group');
+      if (g.title) {
+        var head = el('div', 'cg-head');
+        var t = el('div', 'cg-title');
+        t.appendChild(icon('i-pin'));
+        t.appendChild(el('span', null, g.title.toUpperCase()));
+        head.appendChild(t);
+        if (g.note) head.appendChild(el('div', 'cg-note', g.note));
+        wrap.appendChild(head);
+      }
+      var grid = el('div', 'contact-grid');
+      g.people.forEach(function (p) { grid.appendChild(contactCard(p)); });
+      wrap.appendChild(grid);
+      cbox.appendChild(wrap);
     });
     $('#contacts').hidden = false;
   }

@@ -318,3 +318,13 @@ body:not(.is-sealed) .invite { opacity: 1; }
 
 /* keep focused fields clear of the sticky top bar */
 input, select, textarea, section { scroll-margin-top: 84px; }
+
+/* contacts grouped by venue */
+.contact-groups { margin-top: 6px; }
+.contact-group + .contact-group { margin-top: 18px; padding-top: 16px; border-top: 1px dashed var(--gold-soft); }
+.cg-head { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.cg-title { display: inline-flex; align-items: center; gap: 6px; font-family: var(--caps); font-size: 11px; letter-spacing: 2.2px; color: var(--emerald); }
+.cg-title svg { width: 13px; height: 13px; color: var(--gold); flex: none; }
+.cg-note { font-style: italic; font-size: 13.5px; color: var(--muted); }
+.contact-group .contact-grid { margin-top: 9px; }
+@media (min-width: 600px) { .contact-group .contact:only-child { flex: 0 1 calc(50% - 6px); margin: 0 auto; } }
