@@ -97,8 +97,8 @@ window.INVITE = {
     title: "Any Questions?",
     subtitle: "These two have all the answers",
     people: [
-      { name: "Rakshanya", relation: "Sister of the bride", phone: "+919342629559", display: "+91 93426 29559" },
-      { name: "Rajaharshavarthan", relation: "Brother of the bride", phone: "+919943253338", display: "+91 99432 53338" }
+      { name: "Mr. GD Ramalingam", relation: "Uncle of the bride", phone: "+919344557557", display: "+91 93445 57557" },
+      { name: "Mr. Badri Ganesh", relation: "Uncle of the bride", phone: "+919626959063", display: "+91 96269 59063" }
     ]
   },
 
