@@ -51,7 +51,7 @@ window.MENUS = {
     meals: {
       "Breakfast": [
         ["sw", [["காசி அல்வா", "Ash Gourd Halwa"], ["தேங்காய் ஸ்வீட் பப்பு ரொட்டை", "Pappu Rottai"]]],
-        ["tf", [["பருப்பு ரொட்டை", "Pappu Rottai"], ["மினி ஆனியன் ஊத்தப்பம்", "Mini Onion Uthappam"], ["காரம் தோசை", "Spicy Dosa"]]],
+        ["tf", [["பப்பு ரொட்டை", "Pappu Rottai"], ["மினி ஆனியன் ஊத்தப்பம்", "Mini Onion Uthappam"], ["காரம் தோசை", "Spicy Dosa"]]],
         ["ac", [["பருப்பு ரசம்", "Dal Rasam"], ["சட்னி", "Chutney"], ["சாம்பார்", "Sambar"], ["தக்காளி சட்னி", "Tomato Chutney"], ["பொதினா சட்னி", "Mint Chutney"], ["பாம்பே சாம்பார்", "Bombay Sambar"]]],
         ["bv", [["காபி, டீ", "Coffee & Tea"]]]
       ],
